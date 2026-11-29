@@ -108,6 +108,50 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
  > 
 > 🔑 36 Private Repositories 
  > 
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                1425 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.52 % 
+🌆 Daytime                5642 commits        ████████░░░░░░░░░░░░░░░░░   33.74 % 
+🌃 Evening                4088 commits        ██████░░░░░░░░░░░░░░░░░░░   24.44 % 
+🌙 Night                  5569 commits        ████████░░░░░░░░░░░░░░░░░   33.30 % 
+```
+📅 **I'm Most Productive on Monday** 
+
+```text
+Monday                   3365 commits        █████░░░░░░░░░░░░░░░░░░░░   20.12 % 
+Tuesday                  2675 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.99 % 
+Wednesday                2538 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.18 % 
+Thursday                 1714 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
+Friday                   3159 commits        █████░░░░░░░░░░░░░░░░░░░░   18.89 % 
+Saturday                 1556 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.30 % 
+Sunday                   1717 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Dhaka
+
+💬 Programming Languages: 
+Python                   21 mins             █████████████░░░░░░░░░░░░   52.62 % 
+Bash                     18 mins             ████████████░░░░░░░░░░░░░   46.77 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
+
+🔥 Editors: 
+VS Code                  25 mins             ████████████████░░░░░░░░░   63.17 % 
+Claude Code              14 mins             █████████░░░░░░░░░░░░░░░░   36.83 % 
+
+🐱‍💻 Projects: 
+media download           23 mins             ███████████████░░░░░░░░░░   58.87 % 
+Final Dataset            16 mins             ██████████░░░░░░░░░░░░░░░   41.13 % 
+
+💻 Operating System: 
+Windows                  23 mins             ███████████████░░░░░░░░░░   58.87 % 
+Linux                    16 mins             ██████████░░░░░░░░░░░░░░░   41.13 % 
+```
+
 **I Mostly Code in Python** 
 
 ```text
