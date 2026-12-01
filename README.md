@@ -100,7 +100,7 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
 
 > 📦 1.9 MB Used in GitHub's Storage 
  > 
-> 🏆 557 Contributions in the Year 2026
+> 🏆 561 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -111,21 +111,21 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1425 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.52 % 
-🌆 Daytime                5642 commits        ████████░░░░░░░░░░░░░░░░░   33.74 % 
-🌃 Evening                4088 commits        ██████░░░░░░░░░░░░░░░░░░░   24.44 % 
-🌙 Night                  5569 commits        ████████░░░░░░░░░░░░░░░░░   33.30 % 
+🌞 Morning                1521 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.51 % 
+🌆 Daytime                6052 commits        ████████░░░░░░░░░░░░░░░░░   33.86 % 
+🌃 Evening                4361 commits        ██████░░░░░░░░░░░░░░░░░░░   24.40 % 
+🌙 Night                  5937 commits        ████████░░░░░░░░░░░░░░░░░   33.22 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   3365 commits        █████░░░░░░░░░░░░░░░░░░░░   20.12 % 
-Tuesday                  2675 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.99 % 
-Wednesday                2538 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.18 % 
-Thursday                 1714 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
-Friday                   3159 commits        █████░░░░░░░░░░░░░░░░░░░░   18.89 % 
-Saturday                 1556 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.30 % 
-Sunday                   1717 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
+Monday                   3607 commits        █████░░░░░░░░░░░░░░░░░░░░   20.18 % 
+Tuesday                  2856 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.98 % 
+Wednesday                2708 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
+Thursday                 1830 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.24 % 
+Friday                   3383 commits        █████░░░░░░░░░░░░░░░░░░░░   18.93 % 
+Saturday                 1655 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
+Sunday                   1832 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
 ```
 
 
@@ -155,11 +155,11 @@ Linux                    16 mins             ██████████░�
 **I Mostly Code in Python** 
 
 ```text
-Python                   35 repos            ███████████░░░░░░░░░░░░░░   44.30 % 
-Jupyter Notebook         14 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.72 % 
-JavaScript               13 repos            ████░░░░░░░░░░░░░░░░░░░░░   16.46 % 
-PLpgSQL                  1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
-TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
+Python                   36 repos            ███████████░░░░░░░░░░░░░░   45.00 % 
+Jupyter Notebook         14 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.50 % 
+JavaScript               13 repos            ████░░░░░░░░░░░░░░░░░░░░░   16.25 % 
+PLpgSQL                  1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
+TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
 ```
 
 
