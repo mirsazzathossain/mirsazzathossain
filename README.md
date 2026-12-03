@@ -135,21 +135,21 @@ Sunday                   1832 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-Python                   21 mins             █████████████░░░░░░░░░░░░   52.62 % 
-Bash                     18 mins             ████████████░░░░░░░░░░░░░   46.77 % 
-JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
+Markdown                 18 mins             ██████████░░░░░░░░░░░░░░░   40.82 % 
+Python                   16 mins             █████████░░░░░░░░░░░░░░░░   36.98 % 
+Bash                     10 mins             ██████░░░░░░░░░░░░░░░░░░░   22.00 % 
+Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
 
 🔥 Editors: 
-VS Code                  25 mins             ████████████████░░░░░░░░░   63.17 % 
-Claude Code              14 mins             █████████░░░░░░░░░░░░░░░░   36.83 % 
+VS Code                  45 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-media download           23 mins             ███████████████░░░░░░░░░░   58.87 % 
-Final Dataset            16 mins             ██████████░░░░░░░░░░░░░░░   41.13 % 
+media download           23 mins             █████████████░░░░░░░░░░░░   51.83 % 
+opd                      21 mins             ████████████░░░░░░░░░░░░░   48.07 % 
+annotation               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 
 💻 Operating System: 
-Windows                  23 mins             ███████████████░░░░░░░░░░   58.87 % 
-Linux                    16 mins             ██████████░░░░░░░░░░░░░░░   41.13 % 
+Windows                  45 mins             █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
