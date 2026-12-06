@@ -135,21 +135,19 @@ Sunday                   1832 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-Markdown                 18 mins             ██████████░░░░░░░░░░░░░░░   40.82 % 
-Python                   16 mins             █████████░░░░░░░░░░░░░░░░   36.98 % 
-Bash                     10 mins             ██████░░░░░░░░░░░░░░░░░░░   22.00 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
+Markdown                 18 mins             █████████████████████░░░░   84.74 % 
+Bash                     3 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.84 % 
+Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
 
 🔥 Editors: 
-VS Code                  45 mins             █████████████████████████   100.00 % 
+VS Code                  21 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-media download           23 mins             █████████████░░░░░░░░░░░░   51.83 % 
-opd                      21 mins             ████████████░░░░░░░░░░░░░   48.07 % 
-annotation               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+opd                      21 mins             █████████████████████████   99.79 % 
+annotation               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
 
 💻 Operating System: 
-Windows                  45 mins             █████████████████████████   100.00 % 
+Windows                  21 mins             █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
