@@ -100,7 +100,7 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
 
 > 📦 1.9 MB Used in GitHub's Storage 
  > 
-> 🏆 566 Contributions in the Year 2026
+> 🏆 572 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -108,48 +108,6 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
  > 
 > 🔑 36 Private Repositories 
  > 
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning                1713 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.49 % 
-🌆 Daytime                6879 commits        █████████░░░░░░░░░░░░░░░░   34.09 % 
-🌃 Evening                4911 commits        ██████░░░░░░░░░░░░░░░░░░░   24.34 % 
-🌙 Night                  6675 commits        ████████░░░░░░░░░░░░░░░░░   33.08 % 
-```
-📅 **I'm Most Productive on Monday** 
-
-```text
-Monday                   4087 commits        █████░░░░░░░░░░░░░░░░░░░░   20.25 % 
-Tuesday                  3223 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.97 % 
-Wednesday                3060 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.17 % 
-Thursday                 2062 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
-Friday                   3831 commits        █████░░░░░░░░░░░░░░░░░░░░   18.99 % 
-Saturday                 1853 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.18 % 
-Sunday                   2062 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Dhaka
-
-💬 Programming Languages: 
-Markdown                 18 mins             █████████████████████░░░░   84.74 % 
-Bash                     3 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.84 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
-
-🔥 Editors: 
-VS Code                  21 mins             █████████████████████████   100.00 % 
-
-🐱‍💻 Projects: 
-opd                      21 mins             █████████████████████████   99.79 % 
-annotation               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
-
-💻 Operating System: 
-Windows                  21 mins             █████████████████████████   100.00 % 
-```
-
 **I Mostly Code in Python** 
 
 ```text
