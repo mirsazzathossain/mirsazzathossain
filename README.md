@@ -108,6 +108,54 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
  > 
 > 🔑 36 Private Repositories 
  > 
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                2001 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.47 % 
+🌆 Daytime                8109 commits        █████████░░░░░░░░░░░░░░░░   34.31 % 
+🌃 Evening                5733 commits        ██████░░░░░░░░░░░░░░░░░░░   24.26 % 
+🌙 Night                  7789 commits        ████████░░░░░░░░░░░░░░░░░   32.96 % 
+```
+📅 **I'm Most Productive on Monday** 
+
+```text
+Monday                   4807 commits        █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
+Tuesday                  3773 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.97 % 
+Wednesday                3582 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.16 % 
+Thursday                 2410 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
+Friday                   4503 commits        █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
+Saturday                 2150 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.10 % 
+Sunday                   2407 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Dhaka
+
+💬 Programming Languages: 
+JSON                     2 hrs 27 mins       ██████████░░░░░░░░░░░░░░░   38.99 % 
+Markdown                 2 hrs 3 mins        ████████░░░░░░░░░░░░░░░░░   32.53 % 
+Python                   1 hr 19 mins        █████░░░░░░░░░░░░░░░░░░░░   20.94 % 
+Bash                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
+Text                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+
+🔥 Editors: 
+Claude Code              6 hrs               ████████████████████████░   95.26 % 
+VS Code                  17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
+
+🐱‍💻 Projects: 
+annotation               3 hrs 53 mins       ███████████████░░░░░░░░░░   61.61 % 
+bot                      1 hr 9 mins         █████░░░░░░░░░░░░░░░░░░░░   18.28 % 
+opd                      56 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
+SazAI                    12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
+work                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
+
+💻 Operating System: 
+Windows                  6 hrs 18 mins       █████████████████████████   100.00 % 
+```
+
 **I Mostly Code in Python** 
 
 ```text
