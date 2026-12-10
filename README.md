@@ -111,21 +111,21 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2001 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.47 % 
-🌆 Daytime                8109 commits        █████████░░░░░░░░░░░░░░░░   34.31 % 
-🌃 Evening                5733 commits        ██████░░░░░░░░░░░░░░░░░░░   24.26 % 
-🌙 Night                  7789 commits        ████████░░░░░░░░░░░░░░░░░   32.96 % 
+🌞 Morning                2097 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
+🌆 Daytime                8519 commits        █████████░░░░░░░░░░░░░░░░   34.37 % 
+🌃 Evening                6007 commits        ██████░░░░░░░░░░░░░░░░░░░   24.23 % 
+🌙 Night                  8164 commits        ████████░░░░░░░░░░░░░░░░░   32.94 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   4807 commits        █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
-Tuesday                  3773 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.97 % 
-Wednesday                3582 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.16 % 
-Thursday                 2410 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
-Friday                   4503 commits        █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
-Saturday                 2150 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.10 % 
-Sunday                   2407 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
+Monday                   5047 commits        █████░░░░░░░░░░░░░░░░░░░░   20.36 % 
+Tuesday                  3960 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.98 % 
+Wednesday                3756 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
+Thursday                 2526 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
+Friday                   4727 commits        █████░░░░░░░░░░░░░░░░░░░░   19.07 % 
+Saturday                 2249 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.07 % 
+Sunday                   2522 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.17 % 
 ```
 
 
@@ -135,25 +135,22 @@ Sunday                   2407 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-JSON                     2 hrs 27 mins       ██████████░░░░░░░░░░░░░░░   38.99 % 
-Markdown                 2 hrs 3 mins        ████████░░░░░░░░░░░░░░░░░   32.53 % 
-Python                   1 hr 19 mins        █████░░░░░░░░░░░░░░░░░░░░   20.94 % 
-Bash                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
-Text                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+JSON                     2 hrs 5 mins        ██████████████░░░░░░░░░░░   54.38 % 
+Python                   1 hr 10 mins        ████████░░░░░░░░░░░░░░░░░   30.42 % 
+Markdown                 33 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.62 % 
+Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
+Other                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
 
 🔥 Editors: 
-Claude Code              6 hrs               ████████████████████████░   95.26 % 
-VS Code                  17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
+Claude Code              3 hrs 49 mins       █████████████████████████   99.67 % 
+VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.33 % 
 
 🐱‍💻 Projects: 
-annotation               3 hrs 53 mins       ███████████████░░░░░░░░░░   61.61 % 
-bot                      1 hr 9 mins         █████░░░░░░░░░░░░░░░░░░░░   18.28 % 
-opd                      56 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
-SazAI                    12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
-work                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
+annotation               3 hrs 33 mins       ███████████████████████░░   92.73 % 
+bot                      16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.27 % 
 
 💻 Operating System: 
-Windows                  6 hrs 18 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 50 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
