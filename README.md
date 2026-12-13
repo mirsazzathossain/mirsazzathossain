@@ -135,20 +135,17 @@ Sunday                   2637 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-JSON                     24 mins             ████████████████░░░░░░░░░   62.69 % 
-Python                   12 mins             ████████░░░░░░░░░░░░░░░░░   31.50 % 
-Markdown                 1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
+Bash                     1 min               ███████████████████████░░   93.80 % 
+Python                   0 secs              ██░░░░░░░░░░░░░░░░░░░░░░░   06.20 % 
 
 🔥 Editors: 
-Claude Code              38 mins             █████████████████████████   98.02 % 
-VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
+VS Code                  1 min               █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-annotation               38 mins             █████████████████████████   100.00 % 
+media download           1 min               █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  38 mins             █████████████████████████   100.00 % 
+Windows                  1 min               █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
