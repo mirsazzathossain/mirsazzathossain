@@ -100,7 +100,7 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
 
 > 📦 1.9 MB Used in GitHub's Storage 
  > 
-> 🏆 572 Contributions in the Year 2026
+> 🏆 579 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -111,21 +111,21 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2193 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
-🌆 Daytime                8929 commits        █████████░░░░░░░░░░░░░░░░   34.42 % 
-🌃 Evening                6281 commits        ██████░░░░░░░░░░░░░░░░░░░   24.21 % 
-🌙 Night                  8539 commits        ████████░░░░░░░░░░░░░░░░░   32.92 % 
+🌞 Morning                2097 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
+🌆 Daytime                8526 commits        █████████░░░░░░░░░░░░░░░░   34.39 % 
+🌃 Evening                6007 commits        ██████░░░░░░░░░░░░░░░░░░░   24.23 % 
+🌙 Night                  8164 commits        ████████░░░░░░░░░░░░░░░░░   32.93 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   5287 commits        █████░░░░░░░░░░░░░░░░░░░░   20.38 % 
-Tuesday                  4147 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.99 % 
-Wednesday                3930 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
-Thursday                 2642 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.18 % 
-Friday                   4951 commits        █████░░░░░░░░░░░░░░░░░░░░   19.08 % 
-Saturday                 2348 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.05 % 
-Sunday                   2637 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.16 % 
+Monday                   5054 commits        █████░░░░░░░░░░░░░░░░░░░░   20.38 % 
+Tuesday                  3960 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.97 % 
+Wednesday                3756 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
+Thursday                 2526 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
+Friday                   4727 commits        █████░░░░░░░░░░░░░░░░░░░░   19.07 % 
+Saturday                 2249 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.07 % 
+Sunday                   2522 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.17 % 
 ```
 
 
