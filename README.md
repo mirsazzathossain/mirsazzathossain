@@ -111,21 +111,21 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2875 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 % 
-🌆 Daytime                11889 commits       █████████░░░░░░░░░░░░░░░░   34.83 % 
-🌃 Evening                8203 commits        ██████░░░░░░░░░░░░░░░░░░░   24.03 % 
-🌙 Night                  11164 commits       ████████░░░░░░░░░░░░░░░░░   32.71 % 
+🌞 Morning                2973 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 % 
+🌆 Daytime                12313 commits       █████████░░░░░░░░░░░░░░░░   34.88 % 
+🌃 Evening                8478 commits        ██████░░░░░░░░░░░░░░░░░░░   24.01 % 
+🌙 Night                  11539 commits       ████████░░░░░░░░░░░░░░░░░   32.69 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   7034 commits        █████░░░░░░░░░░░░░░░░░░░░   20.61 % 
-Tuesday                  5479 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
-Wednesday                5148 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
-Thursday                 3468 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.16 % 
-Friday                   6519 commits        █████░░░░░░░░░░░░░░░░░░░░   19.10 % 
-Saturday                 3041 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.91 % 
-Sunday                   3442 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
+Monday                   7285 commits        █████░░░░░░░░░░░░░░░░░░░░   20.64 % 
+Tuesday                  5669 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.06 % 
+Wednesday                5322 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
+Thursday                 3587 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.16 % 
+Friday                   6743 commits        █████░░░░░░░░░░░░░░░░░░░░   19.10 % 
+Saturday                 3140 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
+Sunday                   3557 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
 ```
 
 
@@ -135,17 +135,19 @@ Sunday                   3442 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-Bash                     7 mins              █████████████████░░░░░░░░   68.54 % 
-JSON                     3 mins              ████████░░░░░░░░░░░░░░░░░   31.46 % 
+CSV                      8 mins              ███████████░░░░░░░░░░░░░░   43.10 % 
+Bash                     7 mins              ██████████░░░░░░░░░░░░░░░   39.00 % 
+JSON                     3 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.90 % 
 
 🔥 Editors: 
-VS Code                  10 mins             █████████████████████████   100.00 % 
+VS Code                  18 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-fyp                      10 mins             █████████████████████████   100.00 % 
+fyp                      10 mins             ██████████████░░░░░░░░░░░   56.90 % 
+AC_reviewed_2026-12-18   8 mins              ███████████░░░░░░░░░░░░░░   43.10 % 
 
 💻 Operating System: 
-Windows                  10 mins             █████████████████████████   100.00 % 
+Windows                  18 mins             █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
