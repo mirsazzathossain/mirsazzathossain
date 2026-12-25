@@ -111,21 +111,21 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2973 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 % 
-🌆 Daytime                12313 commits       █████████░░░░░░░░░░░░░░░░   34.88 % 
-🌃 Evening                8478 commits        ██████░░░░░░░░░░░░░░░░░░░   24.01 % 
-🌙 Night                  11539 commits       ████████░░░░░░░░░░░░░░░░░   32.69 % 
+🌞 Morning                3071 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 % 
+🌆 Daytime                12737 commits       █████████░░░░░░░░░░░░░░░░   34.92 % 
+🌃 Evening                8753 commits        ██████░░░░░░░░░░░░░░░░░░░   24.00 % 
+🌙 Night                  11914 commits       ████████░░░░░░░░░░░░░░░░░   32.66 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   7285 commits        █████░░░░░░░░░░░░░░░░░░░░   20.64 % 
-Tuesday                  5669 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.06 % 
-Wednesday                5322 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.08 % 
-Thursday                 3587 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.16 % 
-Friday                   6743 commits        █████░░░░░░░░░░░░░░░░░░░░   19.10 % 
-Saturday                 3140 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
-Sunday                   3557 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
+Monday                   7536 commits        █████░░░░░░░░░░░░░░░░░░░░   20.66 % 
+Tuesday                  5859 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.06 % 
+Wednesday                5496 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
+Thursday                 3706 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.16 % 
+Friday                   6967 commits        █████░░░░░░░░░░░░░░░░░░░░   19.10 % 
+Saturday                 3239 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
+Sunday                   3672 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
 ```
 
 
