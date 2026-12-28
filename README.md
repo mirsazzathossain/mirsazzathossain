@@ -135,19 +135,16 @@ Sunday                   3800 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-CSV                      8 mins              ███████████░░░░░░░░░░░░░░   43.10 % 
-Bash                     7 mins              ██████████░░░░░░░░░░░░░░░   39.00 % 
-JSON                     3 mins              ████░░░░░░░░░░░░░░░░░░░░░   17.90 % 
+CSV                      8 mins              █████████████████████████   100.00 % 
 
 🔥 Editors: 
-VS Code                  18 mins             █████████████████████████   100.00 % 
+VS Code                  8 mins              █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-fyp                      10 mins             ██████████████░░░░░░░░░░░   56.90 % 
-AC_reviewed_2026-12-18   8 mins              ███████████░░░░░░░░░░░░░░   43.10 % 
+AC_reviewed_2026-12-18   8 mins              █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  18 mins             █████████████████████████   100.00 % 
+Windows                  8 mins              █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
