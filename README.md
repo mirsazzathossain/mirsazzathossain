@@ -100,11 +100,11 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
 
 > 📦 1.9 MB Used in GitHub's Storage 
  > 
-> 🏆 598 Contributions in the Year 2026
+> 🏆 599 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 44 Public Repositories 
+> 📜 45 Public Repositories 
  > 
 > 🔑 36 Private Repositories 
  > 
@@ -150,11 +150,11 @@ Windows                  8 mins              ███████████�
 **I Mostly Code in Python** 
 
 ```text
-Python                   36 repos            ███████████░░░░░░░░░░░░░░   45.00 % 
-Jupyter Notebook         14 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.50 % 
-JavaScript               13 repos            ████░░░░░░░░░░░░░░░░░░░░░   16.25 % 
-PLpgSQL                  1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
-TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
+Python                   37 repos            ███████████░░░░░░░░░░░░░░   45.68 % 
+Jupyter Notebook         14 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.28 % 
+JavaScript               13 repos            ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
+PLpgSQL                  1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
+TypeScript               1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
 ```
 
 
