@@ -100,7 +100,7 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
 
 > 📦 1.9 MB Used in GitHub's Storage 
  > 
-> 🏆 599 Contributions in the Year 2026
+> 🏆 601 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -112,7 +112,7 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
 
 ```text
 🌞 Morning                3267 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
-🌆 Daytime                13585 commits       █████████░░░░░░░░░░░░░░░░   34.98 % 
+🌆 Daytime                13588 commits       █████████░░░░░░░░░░░░░░░░   34.98 % 
 🌃 Evening                9303 commits        ██████░░░░░░░░░░░░░░░░░░░   23.95 % 
 🌙 Night                  12686 commits       ████████░░░░░░░░░░░░░░░░░   32.66 % 
 ```
@@ -121,7 +121,7 @@ I am looking for **Ph.D. positions** in Computer Science starting Fall 2027 🤓
 ```text
 Monday                   8038 commits        █████░░░░░░░░░░░░░░░░░░░░   20.69 % 
 Tuesday                  6239 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.06 % 
-Wednesday                5844 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
+Wednesday                5847 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
 Thursday                 3944 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
 Friday                   7415 commits        █████░░░░░░░░░░░░░░░░░░░░   19.09 % 
 Saturday                 3437 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.85 % 
@@ -135,16 +135,16 @@ Sunday                   3924 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Dhaka
 
 💬 Programming Languages: 
-CSV                      8 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  8 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-AC_reviewed_2026-12-18   8 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Windows                  8 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
